@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ch02 - Negative Margins</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="p-8 space-y-4">
+
+    <h1 class="text-2xl font-bold bg-purple-200 text-yellow-400 p-6 rounded-lg text-center">
+        Negative Margins
+    </h1>
+
+    <!-- Overlap effect -->
+    <div class="bg-purple-100 p-4">
+        Parent container
+        <div class="bg-purple-300 p-2 -mt-6">
+            -mt-6 pulls this child up, overlapping parent content
+        </div>
+    </div>
+
+    <!-- Image pull-up example -->
+    <div class="bg-purple-100 p-4 shadow rounded-xl max-w-xs">
+        <div class="bg-gray-300 h-20 w-full rounded-t-xl">
+            
+        </div>
+
+        <div class="bg-indigo-500 text-white p-2 rounded-full w-fit -mt-5 mx-auto">
+                -mt-5 Avatar
+            </div>
+            <p class="mt-2 text-center">The avatar overlaps the top image</p>
+
+    </div>
+
+
+    
+</body>
+</html>

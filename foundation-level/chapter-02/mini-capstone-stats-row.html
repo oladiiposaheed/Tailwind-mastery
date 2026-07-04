@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ch02 Mini Capstone - Hero + Stats</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-200">
+    
+    <!-- Entire page container: flex column to stack hero and stats vertically -->
+    <div class="min-h-screen flex flex-col items-center justify-center space-y-12">
+    
+        <!-- Hero Card -->
+        <div class="bg-white p-8 rounded-2xl shadow-lg text-center
+                    transition hover:shadow-xl duration-300">
+            <h1 class="text-3xl font-bold text-indigo-600">Saheed Oladip</h1>
+            <p class="text-gray-500 mt-2">Frontend Developer & UI Enthusiast</p>
+            <button class="mt-6 bg-indigo-500 text-white px-6 py-2 rounded-full
+                           hover:bg-indigo-600 transition">
+                Get in Touch
+            </button>
+        </div>
+
+        <!-- Stats Row: trust indicators placed below the hero -->
+        <div class="flex space-x-8 text-center">
+
+            <!-- Stat 1 -->
+            <div>
+                <p class="text-2xl font-bold text-gray-800">10k+</p>
+                <p class="text-gray-500 text-sm">Users</p>
+            </div>
+
+            <!-- Stat 2 -->
+            <div>
+                <p class="text-2xl font-bold text-gray-800">99.9%</p>
+                <p class="text-gray-500 text-sm">Uptime</p>
+            </div>
+
+            <!-- Stat 3 -->
+            <div>
+                <p class="text-2xl font-bold text-gray-800">24/7</p>
+                <p class="text-gray-500 text-sm">Support</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
