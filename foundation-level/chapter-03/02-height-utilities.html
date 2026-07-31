@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ch03 - Height Utilities</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="p-8 space-y-6">
+    <h1 class="text-2xl font-bold">Height Utilities</h1>
+
+    <!-- Fixed height boxes -->
+    <div class="flex space-x-4">
+        <div class="bg-green-200 p-2 h-16 w-24">h-16</div>
+        <div class="bg-green-300 p-2 h-24 w-24">h-24</div>
+        <div class="bg-green-400 p-2 h-32 w-24">h-32</div>
+    </div>
+
+    <!-- Fit content height -->
+    <div class="bg-green-500 text-white p-2 h-fit w-48">
+        h-fit: This box's height exactly matches this text content exactly matches this text content.
+    </div>
+
+    <!-- Full height example (parent must have height) -->
+    <div class="bg-gray-300 h-40 mt-4 p-2">
+        Parent (h-40)
+        <div class="bg-indigo-400 h-full">
+            h-full child fills parent height
+        </div>
+    </div>
+</body>
+</html>

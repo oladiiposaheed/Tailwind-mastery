@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ch03 - Viewport Units</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+  <!-- Full screen hero -->
+  <section class="h-screen bg-indigo-500 text-white flex flex-col items-center justify-center text-center px-4">
+    <h1 class="text-4xl font-bold">h-screen hero</h1>
+    <p class="mt-4">This section is exactly the height of your browser window.</p>
+  </section>
+
+  <!-- Full width strip -->
+  <div class="w-screen bg-yellow-400 p-4 mt-8">
+    w-screen: This bar extends to the full viewport width, even if the parent has padding.
+  </div>
+
+  <!-- Minimum height footer push -->
+  <div class="min-h-screen bg-gray-200 flex flex-col justify-between">
+    <p class="p-4">Content</p>
+    <footer class="bg-gray-800 text-white p-4 text-center">Sticky footer using min-h-screen</footer>
+  </div>
+</body>
+</html>

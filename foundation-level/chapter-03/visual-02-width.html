@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-8">
+    <!-- BOX 1: Full width always -->
+    <div class="w-full bg-green-300 p-4 mb-8">
+        <p class="font-bold">w-full (always 100% width)</p>
+        <p>This box stretches edge to edge. On a wide screen, it looks very wide.</p>
+    </div>
+
+    <!-- BOX 2: Full width but constrained -->
+    <div class="w-full max-w-xl mx-auto bg-purple-300 p-4 mb-8">
+         <p class="font-bold">w-full + max-w-xl + mx-auto</p>
+         <p>This box is full width on mobile, but stops at 576px on desktop and centers itself.</p>
+         <p class="mt-2 text-sm">👉 Resize your browser to see it stop growing!</p>
+    </div>
+
+    <!-- BOX 3: Even tighter constraint -->
+    <div class="w-full max-w-sm mx-auto bg-pink-300 p-4">
+        <p class="font-bold">w-full + max-w-sm + mx-auto</p>
+        <p>Even narrower — stops at 384px.</p>
+    </div>
+</body>
+</html>

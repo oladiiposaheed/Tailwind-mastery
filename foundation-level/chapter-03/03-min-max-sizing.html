@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ch03 - Min/Max Sizing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="p-8 space-y-6">
+    <h1 class="text-2xl font-bold">Min & Max Sizing</h1>
+
+    <!-- Max width container for readability -->
+    <div class="bg-yellow-100 p-4 max-w-prose">
+        max-w-prose: A comfortable reading width (~65ch). This text will wrap nicely.
+    </div>
+
+    <!-- Numeric max-widths -->
+    <div class="max-w-xs bg-yellow-200 p-4">max-w-xs (20rem)</div>
+    <div class="max-w-md bg-yellow-300 p-4">max-w-md (28rem)</div>
+    <div class="max-w-xl bg-yellow-400 p-4">max-w-xl (36rem)</div>
+
+    <!-- Min height section -->
+    <div class="min-h-screen bg-purple-100 p-4 flex items-center justify-center text-center">
+        <p>min-h-screen: This section always covers at least the full viewport height.</p>
+    </div>
+
+    <!-- Min-width in flex child (prevent overflow) -->
+    <div class="flex w-64 bg-gray-200">
+        <div class="min-w-0 bg-pink-200 p-2 truncate">min-w-0 allows truncation of longtextthatwouldoverflow</div>
+  </div>
+</body>
+</html>

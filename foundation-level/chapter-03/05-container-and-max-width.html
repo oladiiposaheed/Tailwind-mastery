@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ch03 - Container & Max-Width</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="p-8 space-y-6">
+    <h1 class="text-2xl font-bold">Container vs Max-Width</h1>
+
+    <!-- Standard container -->
+    <div class="container mx-auto bg-blue-100 p-4">
+        container mx-auto – centered and responsive width.
+    </div>
+
+    <!-- Custom max-width -->
+    <div class="max-w-2xl mx-auto bg-green-100 p-4">
+        max-w-2xl mx-auto – fixed 42rem centered block.
+    </div>
+
+    <!-- Comparison -->
+    <div class="max-w-4xl mx-auto bg-pink-100 p-4">
+        max-w-4xl (56rem) – wider than container on smaller screens.
+    </div>
+</body>
+</html>
